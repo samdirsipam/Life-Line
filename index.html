@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lifeline Multispeciality Hospital | Advanced Healthcare</title>
+    <meta name="description" content="Lifeline Multispeciality Hospital delivers world-class medical treatment with compassionate care and cutting-edge technology. Book an appointment today.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="contact-info">
+                <span><i class="fa-solid fa-phone"></i> +1 (800) 123-4567</span>
+                <span><i class="fa-solid fa-envelope"></i> info@lifelinehospital.com</span>
+                <span><i class="fa-solid fa-clock"></i> Emergency: 24/7 Available</span>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header id="header" class="header">
+        <div class="container header-inner">
+            <div class="logo">
+                <a href="index.html">
+                    <i class="fa-solid fa-heart-pulse logo-icon"></i>
+                    <span class="logo-text">Lifeline<span>Hospital</span></span>
+                </a>
+            </div>
+            
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#departments">Departments</a></li>
+                    <li><a href="#doctors">Doctors</a></li>
+                    <li><a href="#facilities">Facilities</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <a href="#appointment" class="btn btn-primary d-none-mobile">Book Appointment</a>
+            
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <button class="menu-close" id="menu-close"><i class="fa-solid fa-xmark"></i></button>
+        <div class="mobile-logo">
+            <i class="fa-solid fa-heart-pulse logo-icon"></i>
+            <span class="logo-text">Lifeline<span>Hospital</span></span>
+        </div>
+        <ul class="mobile-nav-list">
+            <li><a href="#home" class="mobile-link">Home</a></li>
+            <li><a href="#about" class="mobile-link">About</a></li>
+            <li><a href="#departments" class="mobile-link">Departments</a></li>
+            <li><a href="#doctors" class="mobile-link">Doctors</a></li>
+            <li><a href="#facilities" class="mobile-link">Facilities</a></li>
+            <li><a href="#blog" class="mobile-link">Blog</a></li>
+            <li><a href="#contact" class="mobile-link">Contact</a></li>
+        </ul>
+        <a href="#appointment" class="btn btn-primary mobile-btn mobile-link">Book Appointment</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <!-- Unsplash image of hospital exterior/medical context -->
+            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80" alt="Modern Hospital Exterior">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <span class="hero-subtitle">Welcome to Lifeline</span>
+            <h1 class="hero-title">Advanced Healthcare.<br><span>Compassionate Care.</span></h1>
+            <p class="hero-text">Delivering world-class medical treatment with cutting-edge technology and a patient-first approach. Your health is our highest priority.</p>
+            <div class="hero-actions">
+                <a href="#appointment" class="btn btn-primary btn-lg">Book Appointment <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#departments" class="btn btn-outline-light btn-lg">Our Services</a>
+            </div>
+            
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="icon"><i class="fa-solid fa-user-doctor"></i></div>
+                    <div class="stat-text">
+                        <h3>150+</h3>
+                        <p>Specialist Doctors</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="icon"><i class="fa-solid fa-bed-pulse"></i></div>
+                    <div class="stat-text">
+                        <h3>500+</h3>
+                        <p>Hospital Beds</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="icon"><i class="fa-solid fa-face-smile"></i></div>
+                    <div class="stat-text">
+                        <h3>50k+</h3>
+                        <p>Happy Patients</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&q=80" alt="Hospital equipment and staff" class="main-img">
+                    <div class="experience-badge">
+                        <span class="years">25+</span>
+                        <span class="text">Years of<br>Excellence</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <h2 class="section-title">Why Choose <span>Lifeline Hospital?</span></h2>
+                    <p class="section-subtitle">A legacy of healing and innovation</p>
+                    <p class="about-desc">At Lifeline Multispeciality Hospital, we bring together the brightest medical minds and the latest technology to offer comprehensive care across a wide range of specialties. Our multidisciplinary approach ensures that each patient receives personalized, holistic treatment.</p>
+                    
+                    <ul class="features-list">
+                        <li>
+                            <i class="fa-solid fa-circle-check"></i>
+                            <div>
+                                <h4>State-of-the-Art Technology</h4>
+                                <p>Equipped with the latest diagnostic and surgical tools.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-check"></i>
+                            <div>
+                                <h4>24/7 Emergency Care</h4>
+                                <p>Round-the-clock emergency medical services and trauma care.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-check"></i>
+                            <div>
+                                <h4>Patient-Centric Approach</h4>
+                                <p>Compassionate care tailored to individual patient needs.</p>
+                            </div>
+                        </li>
+                    </ul>
+                    
+                    <a href="#contact" class="btn btn-secondary mt-3">Learn More About Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Departments Section -->
+    <section id="departments" class="departments section bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="badge">Specialties</span>
+                <h2 class="section-title">Our Medical <span>Departments</span></h2>
+                <p>Comprehensive care spanning across multiple medical disciplines, delivered by expert teams.</p>
+            </div>
+            
+            <div class="departments-grid">
+                <!-- Cardiology -->
+                <div class="dept-card">
+                    <div class="dept-icon"><i class="fa-solid fa-heart-crack"></i></div>
+                    <h3>Cardiology</h3>
+                    <p>Advanced heart care, complex surgeries, and comprehensive cardiac rehabilitation programs.</p>
+                    <a href="#" class="dept-link">Read More <i class="fa-solid fa-angle-right"></i></a>
+                </div>
+                
+                <!-- Neurology -->
+                <div class="dept-card">
+                    <div class="dept-icon"><i class="fa-solid fa-brain"></i></div>
+                    <h3>Neurology</h3>
+                    <p>Expert diagnosis and treatment for disorders of the brain, spinal cord, and nervous system.</p>
+                    <a href="#" class="dept-link">Read More <i class="fa-solid fa-angle-right"></i></a>
+                </div>
+                
+                <!-- Orthopedics -->
+                <div class="dept-card">
+                    <div class="dept-icon"><i class="fa-solid fa-bone"></i></div>
+                    <h3>Orthopedics</h3>
+                    <p>Comprehensive care for bones, joints, ligaments, tendons, muscles, and nerves.</p>
+                    <a href="#" class="dept-link">Read More <i class="fa-solid fa-angle-right"></i></a>
+                </div>
+                
+                <!-- Pediatrics -->
+                <div class="dept-card">
+                    <div class="dept-icon"><i class="fa-solid fa-baby"></i></div>
+                    <h3>Pediatrics</h3>
+                    <p>Specialized medical care for infants, children, and adolescents with a gentle touch.</p>
+                    <a href="#" class="dept-link">Read More <i class="fa-solid fa-angle-right"></i></a>
+                </div>
+                
+                <!-- Oncology -->
+                <div class="dept-card">
+                    <div class="dept-icon"><i class="fa-solid fa-ribbon"></i></div>
+                    <h3>Oncology</h3>
+                    <p>Advanced cancer treatments, from chemotherapy and radiation to surgical oncology.</p>
+                    <a href="#" class="dept-link">Read More <i class="fa-solid fa-angle-right"></i></a>
+                </div>
+                
+                <!-- Emergency -->
+                <div class="dept-card highlight-card">
+                    <div class="dept-icon"><i class="fa-solid fa-truck-medical"></i></div>
+                    <h3>Emergency Care</h3>
+                    <p>24/7 rapid response trauma center equipped for critical and life-threatening conditions.</p>
+                    <a href="tel:911" class="btn btn-warning mt-2">Call Emergency</a>
+                </div>
+            </div>
+            
+            <div class="text-center mt-4">
+                <a href="#" class="btn btn-outline-primary">View All Departments</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency Banner -->
+    <section class="emergency-banner">
+        <div class="container emergency-inner">
+            <div class="emergency-text">
+                <h2>Need Emergency Care?</h2>
+                <p>Our trauma center is open 24/7, 365 days a year with standby ambulances and expert specialists.</p>
+            </div>
+            <div class="emergency-action">
+                <a href="tel:+18001234567" class="btn btn-light btn-lg pulse-animation">
+                    <i class="fa-solid fa-phone-volume"></i> +1 (800) 123-4567
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section id="doctors" class="doctors section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="badge">Our Experts</span>
+                <h2 class="section-title">Meet Our <span>Specialists</span></h2>
+                <p>Highly qualified, globally trained doctors committed to delivering the best healthcare.</p>
+            </div>
+            
+            <div class="doctors-grid">
+                <!-- Doctor 1 -->
+                <div class="doctor-card">
+                    <div class="doc-image">
+                        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&q=80" alt="Dr. Robert Chen">
+                        <div class="doc-social">
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                        </div>
+                    </div>
+                    <div class="doc-info">
+                        <h3>Dr. Robert Chen</h3>
+                        <span class="doc-specialty">Chief Cardiologist</span>
+                        <p>MD, FACC with 15+ years of experience in complex cardiovascular surgeries.</p>
+                        <a href="#appointment" class="btn btn-sm btn-outline-primary doc-btn">Book Visit</a>
+                    </div>
+                </div>
+                
+                <!-- Doctor 2 -->
+                <div class="doctor-card">
+                    <div class="doc-image">
+                        <img src="https://images.unsplash.com/photo-1594824436940-08d74542289c?auto=format&fit=crop&q=80" alt="Dr. Sarah Miller">
+                        <div class="doc-social">
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                        </div>
+                    </div>
+                    <div class="doc-info">
+                        <h3>Dr. Sarah Miller</h3>
+                        <span class="doc-specialty">Senior Neurologist</span>
+                        <p>Specialist in stroke management and neurodegenerative disorders. Ph.D. in Neurology.</p>
+                        <a href="#appointment" class="btn btn-sm btn-outline-primary doc-btn">Book Visit</a>
+                    </div>
+                </div>
+                
+                <!-- Doctor 3 -->
+                <div class="doctor-card">
+                    <div class="doc-image">
+                        <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&q=80" alt="Dr. James Wilson">
+                        <div class="doc-social">
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                        </div>
+                    </div>
+                    <div class="doc-info">
+                        <h3>Dr. James Wilson</h3>
+                        <span class="doc-specialty">Head of Orthopedics</span>
+                        <p>Renowned for minimally invasive joint replacement surgeries and sports medicine.</p>
+                        <a href="#appointment" class="btn btn-sm btn-outline-primary doc-btn">Book Visit</a>
+                    </div>
+                </div>
+                
+                <!-- Doctor 4 -->
+                <div class="doctor-card">
+                    <div class="doc-image">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&q=80" alt="Dr. Elena Rodriguez">
+                        <div class="doc-social">
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                        </div>
+                    </div>
+                    <div class="doc-info">
+                        <h3>Dr. Elena Rodriguez</h3>
+                        <span class="doc-specialty">Pediatrician</span>
+                        <p>Dedicated to providing compassionate and comprehensive care for children of all ages.</p>
+                        <a href="#appointment" class="btn btn-sm btn-outline-primary doc-btn">Book Visit</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment & Facilities Section -->
+    <section id="appointment" class="appointment-section section bg-light border-top">
+        <div class="container">
+            <div class="appointment-layout">
+                <!-- Form Box -->
+                <div class="appointment-box">
+                    <div class="form-header">
+                        <h2>Book an <span>Appointment</span></h2>
+                        <p>Fill out the form below and we will confirm your appointment shortly.</p>
+                    </div>
+                    <form id="booking-form" class="booking-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" required placeholder="(123) 456-7890">
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" placeholder="john@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="department">Department *</label>
+                                <select id="department" required>
+                                    <option value="" disabled selected>Select Department</option>
+                                    <option value="cardiology">Cardiology</option>
+                                    <option value="neurology">Neurology</option>
+                                    <option value="orthopedics">Orthopedics</option>
+                                    <option value="pediatrics">Pediatrics</option>
+                                    <option value="general">General Consultation</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date">Preferred Date *</label>
+                                <input type="date" id="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time">Preferred Time</label>
+                                <select id="time">
+                                    <option value="" disabled selected>Select Time</option>
+                                    <option value="morning">Morning (9 AM - 12 PM)</option>
+                                    <option value="afternoon">Afternoon (1 PM - 4 PM)</option>
+                                    <option value="evening">Evening (5 PM - 8 PM)</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Additional Notes (Optional)</label>
+                            <textarea id="message" rows="3" placeholder="Symptoms, previous conditions, etc."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block btn-lg">Confirm Appointment</button>
+                        <div id="form-msg" class="form-message"></div>
+                    </form>
+                </div>
+                
+                <!-- Facilities Showcase -->
+                <div id="facilities" class="facilities-showcase">
+                    <h3>World-Class <span>Facilities</span></h3>
+                    <p>We provide a healing environment with premium amenities ensuring maximum comfort and safety for our patients.</p>
+                    
+                    <div class="fac-grid">
+                        <div class="fac-item">
+                            <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&q=80" alt="Advanced MRI">
+                            <div class="fac-overlay">
+                                <h4>Advanced Imaging</h4>
+                            </div>
+                        </div>
+                        <div class="fac-item">
+                            <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&q=80" alt="Modern OT">
+                            <div class="fac-overlay">
+                                <h4>Modular OTs</h4>
+                            </div>
+                        </div>
+                        <div class="fac-item">
+                            <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&q=80" alt="ICU">
+                            <div class="fac-overlay">
+                                <h4>Critical Care (ICU)</h4>
+                            </div>
+                        </div>
+                        <div class="fac-item">
+                            <img src="https://plus.unsplash.com/premium_photo-1663126298656-33616be83c32?auto=format&fit=crop&q=80" alt="Luxury Patient Room">
+                            <div class="fac-overlay">
+                                <h4>Premium Rooms</h4>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <ul class="fac-list">
+                        <li><i class="fa-solid fa-check text-primary"></i> 24/7 In-house Pharmacy</li>
+                        <li><i class="fa-solid fa-check text-primary"></i> Fully Automated Laboratory</li>
+                        <li><i class="fa-solid fa-check text-primary"></i> Blood Bank & Dialysis Unit</li>
+                        <li><i class="fa-solid fa-check text-primary"></i> Hygienic Cafeteria</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Health Blog Section -->
+    <section id="blog" class="blog section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="badge">News & Articles</span>
+                <h2 class="section-title">Latest Health <span>Insights</span></h2>
+                <p>Stay informed with tips, medical news, and healthy lifestyle advice from our experts.</p>
+            </div>
+            
+            <div class="blog-grid">
+                <!-- Blog 1 -->
+                <article class="blog-card">
+                    <div class="blog-img">
+                        <img src="https://images.unsplash.com/photo-1505576399279-565b52d4ac71?auto=format&fit=crop&q=80" alt="Heart Health">
+                        <span class="blog-date">March 10, 2026</span>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-cat">Cardiology</span>
+                        <h3><a href="#">7 Essential Habits for a Healthy Heart</a></h3>
+                        <p>Learn simple daily routines that can significantly reduce your risk of cardiovascular diseases.</p>
+                        <a href="#" class="read-more">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                
+                <!-- Blog 2 -->
+                <article class="blog-card">
+                    <div class="blog-img">
+                        <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&q=80" alt="Fitness">
+                        <span class="blog-date">March 05, 2026</span>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-cat">Wellness</span>
+                        <h3><a href="#">The Importance of Regular Health Check-ups</a></h3>
+                        <p>Early detection saves lives. Find out which screening tests you need based on your age and gender.</p>
+                        <a href="#" class="read-more">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                
+                <!-- Blog 3 -->
+                <article class="blog-card">
+                    <div class="blog-img">
+                        <img src="https://images.unsplash.com/photo-1584362917165-526a968579e8?auto=format&fit=crop&q=80" alt="Nutrition">
+                        <span class="blog-date">February 28, 2026</span>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-cat">Nutrition</span>
+                        <h3><a href="#">Superfoods to Boost Your Immune System</a></h3>
+                        <p>Incorporate these nutrient-dense foods into your diet to naturally strengthen your body's defenses.</p>
+                        <a href="#" class="read-more">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Map Section -->
+    <section id="contact" class="contact section bg-light border-top">
+        <div class="container">
+            <div class="contact-layout">
+                <div class="contact-info-boxes">
+                    <div class="section-header">
+                        <span class="badge">Get in Touch</span>
+                        <h2 class="section-title">Contact <span>Information</span></h2>
+                        <p>We're here to help. Reach out to us for general inquiries or to locate our facility.</p>
+                    </div>
+                    
+                    <div class="info-grid">
+                        <div class="info-box">
+                            <div class="icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <h4>Hospital Address</h4>
+                                <p>123 Medical Boulevard, Health City, NY 10021, USA</p>
+                            </div>
+                        </div>
+                        <div class="info-box">
+                            <div class="icon"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <h4>Phone Numbers</h4>
+                                <p>Main: +1 (800) 123-4567<br>Emergency: +1 (800) 911-0000</p>
+                            </div>
+                        </div>
+                        <div class="info-box">
+                            <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <h4>Email Accounts</h4>
+                                <p>Info: info@lifelinehospital.com<br>Support: care@lifelinehospital.com</p>
+                            </div>
+                        </div>
+                        <div class="info-box">
+                            <div class="icon"><i class="fa-solid fa-clock"></i></div>
+                            <div>
+                                <h4>Working Hours</h4>
+                                <p>OPD: Mon-Sat, 8:00 AM - 8:00 PM<br>Emergency: 24/7 Available</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="map-container">
+                    <!-- Google Maps Embed Iframe -->
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.15830869428!2d-74.119763973046!3d40.69766374874431!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2s!4v1684358941459!5m2!1sen!2s" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container footer-grid">
+                <!-- Col 1 -->
+                <div class="footer-col brand-col">
+                    <div class="footer-logo">
+                        <i class="fa-solid fa-heart-pulse logo-icon"></i>
+                        <span class="logo-text">Lifeline<span>Hospital</span></span>
+                    </div>
+                    <p class="footer-desc">Lifeline Multispeciality Hospital is dedicated to providing superior patient care, advancing medical science, and training future healthcare leaders.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Col 2 -->
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#about"><i class="fa-solid fa-angle-right"></i> About Us</a></li>
+                        <li><a href="#doctors"><i class="fa-solid fa-angle-right"></i> Our Doctors</a></li>
+                        <li><a href="#appointment"><i class="fa-solid fa-angle-right"></i> Book Appointment</a></li>
+                        <li><a href="#facilities"><i class="fa-solid fa-angle-right"></i> Facilities</a></li>
+                        <li><a href="#blog"><i class="fa-solid fa-angle-right"></i> Latest News</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Col 3 -->
+                <div class="footer-col">
+                    <h3>Departments</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fa-solid fa-angle-right"></i> Cardiology</a></li>
+                        <li><a href="#"><i class="fa-solid fa-angle-right"></i> Neurology</a></li>
+                        <li><a href="#"><i class="fa-solid fa-angle-right"></i> Orthopedics</a></li>
+                        <li><a href="#"><i class="fa-solid fa-angle-right"></i> Pediatrics</a></li>
+                        <li><a href="#"><i class="fa-solid fa-angle-right"></i> Dental Care</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Col 4 -->
+                <div class="footer-col">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to our newsletter for health tips and updates.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email Address" required>
+                        <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container bottom-inner">
+                <p>&copy; 2026 Lifeline Multispeciality Hospital. All Rights Reserved.</p>
+                <div class="legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <a href="#home" class="back-to-top" id="backToTop"><i class="fa-solid fa-arrow-up"></i></a>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+</html>
